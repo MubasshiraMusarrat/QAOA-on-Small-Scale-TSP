@@ -17,3 +17,5 @@ This project:
 5. Samples the optimized circuit, decodes valid tours, and picks the best one.
 6. Solves the same instance classically with OR-Tools and compares the routes and execution times.
 7. Visualizes both solutions on the city graph.
+C:\Users\mubas\OneDrive - BUET\Desktop\QC\Project\qaoa_schematic.png
+
